@@ -1,1 +1,3 @@
 # aishit-checker
+
+项目正在草案阶段...
